@@ -2,6 +2,9 @@
 
 An AI-powered Python programming assistant built with Streamlit and Groq API.
 
+## Application Preview
+![Python AI Coder Screenshot](images/python-ai-coder-demo.png)
+
 ## Overview
 
 Python AI Coder is a web-based assistant designed to help beginner and intermediate developers learn Python programming.
